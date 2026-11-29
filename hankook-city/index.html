@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Hankook City serves comforting, authentic Korean favorites made with care. Find your new favorite bowl, grill, or street-food snack."
+    />
+    <meta name="theme-color" content="#f7f5ef" />
+    <title>Hankook City — Authentic Korean Food</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./menu-data.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">
+      <span>Good food, good mood.</span>
+      <span class="announcement-detail">Made with love, served with a little Seoul.</span>
+      <a href="#menu">Explore the menu <span aria-hidden="true">↗</span></a>
+    </div>
+
+    <header class="site-header">
+      <a class="wordmark" href="#home" aria-label="Hankook City home">
+        <span class="wordmark-korean" lang="ko">한국의 맛</span>
+        <span class="wordmark-name">HANKOOK <i>CITY</i></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <a href="#menu">Our menu</a>
+        <a href="#story">Our story</a>
+        <a href="#visit">Find us</a>
+        <a href="./account.html">Account</a>
+      </nav>
+      <button class="bag-button" type="button" aria-label="Open your bag">
+        Your bag <span class="bag-count" aria-live="polite">0</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 12H4L5 8Z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A taste of Korea, close to home</p>
+          <h1>Come hungry.<br /><em>Leave happy.</em></h1>
+          <p class="hero-description">
+            From the first crunch of kimchi to the last spoonful of jjigae,
+            there’s always room at our table.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#menu">Discover the menu <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#story">A little about us <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note">
+            <span class="note-mark" aria-hidden="true">✳</span>
+            <span>Cooked from the heart,<br />shared with everyone.</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="hero-image" role="img" aria-label="A colorful Korean meal with rice, vegetables, and side dishes"></div>
+          <div class="hero-sticker"><span>맛있게<br />드세요</span><small>Enjoy your meal</small></div>
+          <p class="image-caption"><span>01</span> A little bowl of comfort</p>
+        </div>
+        <div class="hero-side-note">SEOUL SOUL · EVERYDAY COMFORT · GOOD COMPANY</div>
+      </section>
+
+      <section class="intro-strip" aria-label="Our cooking values">
+        <span>Made fresh, always</span><i>✳</i><span>Big Korean flavors</span><i>✳</i><span>Best shared together</span>
+      </section>
+
+      <section class="menu-section section-wrap" id="menu">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> The good stuff</p>
+            <h2>Explore the <em>menu</em></h2>
+          </div>
+          <p class="section-description">Five little corners of our kitchen.<br />Find something lovely to eat or sip.</p>
+        </div>
+        <nav class="category-links" aria-label="Menu categories">
+          <a class="category-link" href="./menu/tea.html"><span>01</span><strong>Tea</strong><small>Slow-steeped comfort</small><i aria-hidden="true">↗</i></a>
+          <a class="category-link" href="./menu/appetizers.html"><span>02</span><strong>Appetizers</strong><small>A little something to share</small><i aria-hidden="true">↗</i></a>
+          <a class="category-link" href="./menu/main-course.html"><span>03</span><strong>Main Course</strong><small>Come hungry</small><i aria-hidden="true">↗</i></a>
+          <a class="category-link" href="./menu/lunch-box.html"><span>04</span><strong>Lunch Box</strong><small>Your midday favorite</small><i aria-hidden="true">↗</i></a>
+          <a class="category-link" href="./menu/beverages.html"><span>05</span><strong>Beverages</strong><small>Something refreshing</small><i aria-hidden="true">↗</i></a>
+        </nav>
+        <p class="eyebrow favorites-label"><span class="eyebrow-line"></span> A few house favorites</p>
+        <div class="menu-controls">
+          <div class="filter-list" role="group" aria-label="Filter menu by category">
+            <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Everything</button>
+            <button class="filter-chip" type="button" data-filter="bowls" aria-pressed="false">Bowls &amp; plates</button>
+            <button class="filter-chip" type="button" data-filter="grill" aria-pressed="false">From the grill</button>
+            <button class="filter-chip" type="button" data-filter="comfort" aria-pressed="false">Comfort food</button>
+            <button class="filter-chip" type="button" data-filter="street" aria-pressed="false">Street food</button>
+          </div>
+          <p class="menu-count"><span id="visible-count">8</span> good things</p>
+        </div>
+        <div class="dish-grid" id="dish-grid">
+          <article class="dish-card" data-category="comfort" data-id="app-house-kimchi" data-name="House Kimchi" data-price="7">
+            <div class="dish-photo photo-kimchi">
+              <span class="dish-index">01</span><span class="dish-tag">House favorite</span>
+            </div>
+            <div class="dish-info"><div><h3>House Kimchi</h3><p>Our slow-fermented napa cabbage, crisp, tangy &amp; full of life.</p></div><span class="dish-price">$7</span></div>
+            <button class="add-button" type="button" aria-label="Add House Kimchi to your bag">Add to bag <span>＋</span></button>
+          </article>
+          <article class="dish-card" data-category="bowls" data-id="main-bibimbap" data-name="Bulgogi Bibimbap" data-price="16">
+            <div class="dish-photo photo-bibimbap">
+              <span class="dish-index">02</span><span class="dish-tag">Color me hungry</span>
+            </div>
+            <div class="dish-info"><div><h3>Bulgogi Bibimbap</h3><p>Warm rice, seasonal vegetables, bulgogi &amp; a sunny-side egg.</p></div><span class="dish-price">$16</span></div>
+            <button class="add-button" type="button" aria-label="Add Bulgogi Bibimbap to your bag">Add to bag <span>＋</span></button>
+          </article>
+          <article class="dish-card" data-category="grill" data-id="main-beef-bulgogi" data-name="Beef Bulgogi" data-price="19">
+            <div class="dish-photo photo-bulgogi">
+              <span class="dish-index">03</span><span class="dish-tag">Grill &amp; thrill</span>
+            </div>
+            <div class="dish-info"><div><h3>Beef Bulgogi</h3><p>Thin-sliced beef, pear-soy marinade, gently charred at the edges.</p></div><span class="dish-price">$19</span></div>
+            <button class="add-button" type="button" aria-label="Add Beef Bulgogi to your bag">Add to bag <span>＋</span></button>
+          </article>
+          <article class="dish-card" data-category="grill" data-id="main-samgyeopsal" data-name="Samgyeopsal Set" data-price="22">
+            <div class="dish-photo photo-samgyeopsal">
+              <span class="dish-index">04</span><span class="dish-tag">For the table</span>
+            </div>
+            <div class="dish-info"><div><h3>Samgyeopsal Set</h3><p>Sizzling pork belly with lettuce wraps, ssamjang &amp; all the little sides.</p></div><span class="dish-price">$22</span></div>
+            <button class="add-button" type="button" aria-label="Add Samgyeopsal Set to your bag">Add to bag <span>＋</span></button>
+          </article>
+          <article class="dish-card" data-category="street" data-id="app-tteokbokki" data-name="Tteokbokki" data-price="12">
+            <div class="dish-photo photo-tteokbokki">
+              <span class="dish-index">05</span><span class="dish-tag">A little spicy</span>
+            </div>
+            <div class="dish-info"><div><h3>Tteokbokki</h3><p>Chewy rice cakes in a cozy, sweet-and-spicy gochujang sauce.</p></div><span class="dish-price">$13</span></div>
+            <button class="add-button" type="button" aria-label="Add Tteokbokki to your bag">Add to bag <span>＋</span></button>
+          </article>
+          <article class="dish-card" data-category="bowls" data-id="main-japchae" data-name="Beef Japchae" data-price="16">
+            <div class="dish-photo photo-japchae">
+              <span class="dish-index">06</span><span class="dish-tag">Silky &amp; savory</span>
+            </div>
+            <div class="dish-info"><div><h3>Beef Japchae</h3><p>Glass noodles tossed with beef, vegetables &amp; sesame.</p></div><span class="dish-price">$16</span></div>
+            <button class="add-button" type="button" aria-label="Add Japchae to your bag">Add to bag <span>＋</span></button>
+          </article>
+          <article class="dish-card" data-category="comfort" data-id="main-kimchi-jjigae" data-name="Kimchi Jjigae" data-price="17">
+            <div class="dish-photo photo-jjigae">
+              <span class="dish-index">07</span><span class="dish-tag">A hug in a bowl</span>
+            </div>
+            <div class="dish-info"><div><h3>Kimchi Jjigae</h3><p>Deep, warming kimchi stew with tofu, pork &amp; a bowl of rice.</p></div><span class="dish-price">$17</span></div>
+            <button class="add-button" type="button" aria-label="Add Kimchi Jjigae to your bag">Add to bag <span>＋</span></button>
+          </article>
+          <article class="dish-card" data-category="comfort" data-id="main-soondubu" data-name="Soondubu Jjigae" data-price="17">
+            <div class="dish-photo photo-soondubu">
+              <span class="dish-index">08</span><span class="dish-tag">Soft, warm, lovely</span>
+            </div>
+            <div class="dish-info"><div><h3>Soondubu Jjigae</h3><p>Silky soft tofu in a bubbling, gently spicy broth with rice.</p></div><span class="dish-price">$17</span></div>
+            <button class="add-button" type="button" aria-label="Add Soondubu Jjigae to your bag">Add to bag <span>＋</span></button>
+          </article>
+        </div>
+        <p class="menu-footnote">All dishes can be made with care for your preferences. Please ask us about ingredients and allergens.</p>
+      </section>
+
+      <section class="story-section" id="story">
+        <div class="story-photo" role="img" aria-label="A shared table filled with Korean dishes"></div>
+        <div class="story-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> More than a meal</p>
+          <h2>Food tastes better<br />when we <em>share.</em></h2>
+          <p>Hankook City is our little love letter to Korean home cooking: generous bowls, the happy hum of a shared table, and flavors that stay with you.</p>
+          <p>Come as you are. Bring your people. We’ll save you a seat.</p>
+          <a class="text-link" href="#visit">Come say hello <span aria-hidden="true">↗</span></a>
+          <span class="story-doodle" aria-hidden="true">정성껏<br /><small>made with care</small></span>
+        </div>
+      </section>
+
+      <section class="visit-section section-wrap" id="visit">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> Pull up a chair</p>
+          <h2>There’s room<br />at our <em>table.</em></h2>
+        </div>
+        <div class="visit-details">
+          <div><span class="detail-label">Come find us</span><p>18 Little Seoul Lane<br />Your neighborhood, USA</p></div>
+          <div><span class="detail-label">When we’re cooking</span><p>Every day, 11:30 am – 9:00 pm<br />Good things take time.</p></div>
+          <a class="button button-light" href="mailto:hello@hankookcity.example">Say annyeong <span aria-hidden="true">↗</span></a>
+        </div>
+        <span class="visit-seal" aria-hidden="true">어서오세요<br /><small>you’re always welcome</small></span>
+      </section>
+
+      <section class="newsletter">
+        <span class="newsletter-flower" aria-hidden="true">✳</span>
+        <p class="eyebrow">A little note from our kitchen</p>
+        <h2>Good things are <em>cooking.</em></h2>
+        <p>Follow along for new dishes, little stories &amp; extra reasons to stop by.</p>
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer">Find us on Instagram <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="wordmark footer-wordmark" href="#home">
+        <span class="wordmark-korean" lang="ko">한국의 맛</span>
+        <span class="wordmark-name">HANKOOK <i>CITY</i></span>
+      </a>
+      <p>Authentic Korean food, made with heart.</p>
+      <span>© <span id="year"></span> Hankook City. Made for sharing.</span>
+    </footer>
+
+    <div class="drawer-backdrop" hidden></div>
+    <aside class="bag-drawer" aria-label="Your bag" aria-hidden="true">
+      <div class="drawer-heading">
+        <div><p class="eyebrow">A little something</p><h2>Your bag <span class="drawer-count">(0)</span></h2></div>
+        <button class="drawer-close" type="button" aria-label="Close your bag">×</button>
+      </div>
+      <div class="bag-items"></div>
+      <div class="empty-bag"><span aria-hidden="true">✳</span><p>Your bag’s looking a little lonely.</p><a href="#menu">Find something delicious</a></div>
+      <div class="drawer-footer" hidden>
+        <div class="subtotal-row"><span>Subtotal</span><strong>$0</strong></div>
+        <p class="checkout-note">Pickup and delivery details can be arranged with our team.</p>
+        <button class="checkout-button" type="button">Place an order <span aria-hidden="true">↗</span></button>
+      </div>
+    </aside>
+    <div class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

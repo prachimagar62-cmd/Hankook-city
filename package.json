@@ -1,0 +1,32 @@
+{
+  "name": "gymshark-mern-app",
+  "version": "1.0.0",
+  "description": "Full MERN Stack Gymshark E-Commerce Website (React + Vite + Express + MongoDB)",
+  "main": "start.js",
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "start": "node start.js",
+    "dev": "node start-hankook.js",
+    "run": "node start.js",
+    "hankook": "node start-hankook.js",
+    "hankook:admin": "node --env-file-if-exists=backend/.env backend/src/createHankookAdmin.js",
+    "build": "npm --prefix frontend run build",
+    "seed": "node backend/src/seed.js",
+    "backend": "node --env-file-if-exists=backend/.env backend/index.js",
+    "frontend": "npm --prefix frontend run dev",
+    "vercel-build": "npm run build && node scripts/copy-hankook-assets.js && npm --prefix frontend run build:hankook"
+  },
+  "keywords": [
+    "gymshark",
+    "mern",
+    "react",
+    "express",
+    "mongodb",
+    "ecommerce"
+  ],
+  "author": "Prince-KC",
+  "license": "ISC"
+}
